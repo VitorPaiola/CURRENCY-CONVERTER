@@ -1,7 +1,10 @@
 # 💱 Currency Converter
 
-<img width="1486" height="618" alt="image" src="https://github.com/user-attachments/assets/c44ceabe-ef96-4be7-b445-d44ad0c2c94c" />
+## 🔗 Demonstração 
 
+👉 **[Acesse o projeto online](https://conversor-online.netlify.app/)**
+
+<img width="1486" height="618" alt="image" src="https://github.com/user-attachments/assets/c44ceabe-ef96-4be7-b445-d44ad0c2c94c" />
 
 Um conversor de moedas simples e responsivo desenvolvido com **HTML, CSS e JavaScript**, utilizando uma API de taxas de câmbio em tempo real.
 
